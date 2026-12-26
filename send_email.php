@@ -27,9 +27,11 @@ require'vendor/phpmailer/phpmailer/src/SMTP.php';
 // Function to fetch weather data using file_get_contents
 function fetchWeatherData($location)
 {
+
     $weatherApiKey = '0dcc0217b2244e78888154028242604'; // Weather API key
     $cleanLocation = trim($location);
     $url = "https://api.weatherapi.com/v1/current.json?key=" . urlencode($weatherApiKey) . "&q=" . urlencode($cleanLocation);
+
 
     // Make HTTP request to the weather API
     $response = @file_get_contents($url);
@@ -84,6 +86,7 @@ $resolvedLabel= trim(implode(',', array_filter([$resolvedCity, $resolvedRegion,$
             $mail->isSMTP();
             $mail->Host       = 'smtp.gmail.com';
             $mail->SMTPAuth   = true;
+
             $mail->Username   = 'xysi@gmail.com'; //  Gmail email address
             $mail->Password   = 'lqbttjwxxjeysufz'; // Gmail password
             $mail->SMTPSecure = 'tls';
@@ -99,9 +102,11 @@ $resolvedLabel= trim(implode(',', array_filter([$resolvedCity, $resolvedRegion,$
             $mail->Body    = "
             Weather Summary for $location 
             Hello Dear user,
+            
             hope this email finds you well. As part of our commitment to keeping you 
             informed about the weather conditions in your area, I'm pleased to provide you 
             with a summary of the recent weather patterns in  {$resolvedLabel},.
+
 
             \n\n$weatherSummary\n\n
             Please note that this summary is based on available data and forecasts, 
@@ -179,4 +184,6 @@ $resolvedLabel= trim(implode(',', array_filter([$resolvedCity, $resolvedRegion,$
     header('Location: index.php');
     exit;
 }
+
+
 

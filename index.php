@@ -69,17 +69,17 @@
 
 <body>
     <div class="container">
-        <h1>Weather Data Emailer Application</h1>
+        <h1>Get Weather information</h1>
         <form action="send_email.php" method="POST">
             <div class="form-group">
-                <label for="location"><i class="fas fa-map-marker-alt"></i> Enter Location:</label>
+                <label for="location"><i class="fas fa-map-marker-alt"></i> Enter Desired Location:</label>
                 <input type="text" id="location" name="location" placeholder="E.g., City, Country" required>
             </div>
             <div class="form-group">
-                <label for="email"><i class="fas fa-envelope"></i> Enter Email:</label>
+                <label for="email"><i class="fas fa-envelope"></i> Enter your Email:</label>
                 <input type="email" id="email" name="email" placeholder="YourEmail@example.com" required>
             </div>
-            <button type="submit">Get Weather</button>
+            <button type="submit">Click Here To Get Information</button>
         </form>
     </div>
 </body>

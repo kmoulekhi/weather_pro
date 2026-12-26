@@ -84,7 +84,7 @@ $resolvedLabel= trim(implode(',', array_filter([$resolvedCity, $resolvedRegion,$
             $mail->isSMTP();
             $mail->Host       = 'smtp.gmail.com';
             $mail->SMTPAuth   = true;
-            $mail->Username   = 'kanakmoulekhi@gmail.com'; //  Gmail email address
+            $mail->Username   = 'xysi@gmail.com'; //  Gmail email address
             $mail->Password   = 'lqbttjwxxjeysufz'; // Gmail password
             $mail->SMTPSecure = 'tls';
             $mail->Port       = 587;
